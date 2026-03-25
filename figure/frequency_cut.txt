@@ -1,0 +1,45 @@
+
+ mass[0] = 0.3333333333333333 
+ mass[1] = 0.3333333333333333 
+ mass[2] = 0.3333333333333333 
+
+ total mass = 1.0 
+
+ puncture distance r[(0, 1)] = 10.000000001866816 
+
+ puncture distance r[(0, 2)] = 10.00100015185163 
+
+ puncture distance r[(1, 0)] = 10.000000001866816 
+
+ puncture distance r[(1, 2)] = 10.002 
+
+ puncture distance r[(2, 0)] = 10.00100015185163 
+
+ puncture distance r[(2, 1)] = 10.002 
+
+
+ orbital period estimate:    T_orbital[(0, 1)] = 243.34672062655923 
+ orbital frequency estimate: f_orbital[(0, 1)] = 0.004109362959259285 
+
+ orbital period estimate:    T_orbital[(0, 2)] = 243.38322902220204 
+ orbital frequency estimate: f_orbital[(0, 2)] = 0.004108746539428883 
+
+ orbital period estimate:    T_orbital[(1, 0)] = 243.34672062655923 
+ orbital frequency estimate: f_orbital[(1, 0)] = 0.004109362959259285 
+
+ orbital period estimate:    T_orbital[(1, 2)] = 243.41972822466343 
+ orbital frequency estimate: f_orbital[(1, 2)] = 0.004108130459652199 
+
+ orbital period estimate:    T_orbital[(2, 0)] = 243.38322902220204 
+ orbital frequency estimate: f_orbital[(2, 0)] = 0.004108746539428883 
+
+ orbital period estimate:    T_orbital[(2, 1)] = 243.41972822466343 
+ orbital frequency estimate: f_orbital[(2, 1)] = 0.004108130459652199 
+
+
+ Orbital frequency estimate:            f_orbital_min = 0.004108130459652199
+ Gravitational Wave frequency estimate: f_GW_min      = 0.004108130459652199
+
+ Frequency Cut estimate: frequency_cut = 0.008216260919304398
+ Omega Cut estimate:     omega_cut     = 0.051624289888127235
+

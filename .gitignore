@@ -1,0 +1,5 @@
+binary_output/
+AMSS_NCKU_output/
+AMSS_NCKU_source_copy/
+*.dat
+*.log
